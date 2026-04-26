@@ -1,0 +1,10 @@
+node_modules
+dist
+*.tsbuildinfo
+.webcli
+.webtotool
+.claude
+.env
+.env.*
+!.env.example
+.DS_Store
